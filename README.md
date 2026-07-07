@@ -1,5 +1,5 @@
 # TGPALA Election Portal — Prototype
-
+## welcom
 A front-end prototype of the TGPALA Online Election Management System (Department of
 Technical Education, Telangana). Built with React + Tailwind. This is a UI/UX
 prototype with in-memory mock data (115 colleges, sample members, posts and
